@@ -1,0 +1,1 @@
+[![Java CI with Gradle for Delivery Tests](https://github.com/ahmetovdanis2019-bot/patterns/actions/workflows/gradle.yml/badge.svg)](https://github.com/ahmetovdanis2019-bot/patterns/actions/workflows/gradle.yml)
