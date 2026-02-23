@@ -40,7 +40,6 @@ class DeliveryTest {
         $("[data-test-id=success-notification]").shouldBe(Condition.visible, Duration.ofSeconds(15))
                 .shouldHave(Condition.text("Встреча успешно забронирована на " + firstMeetingDate));
 
-        /
         $("[data-test-id=date] input").sendKeys(Keys.chord(Keys.CONTROL, "a"), Keys.BACK_SPACE);
         $("[data-test-id=date] input").setValue(secondMeetingDate);
         $$("button").find(Condition.exactText("Забронировать")).click();
